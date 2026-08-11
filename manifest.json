@@ -1,0 +1,15 @@
+{
+  "name": "Salary Cycle Ledger",
+  "short_name": "Ledger",
+  "description": "Track salary, daily expenses, and category-wise spending across your 5th-to-5th salary cycle.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1C2321",
+  "theme_color": "#1C2321",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
